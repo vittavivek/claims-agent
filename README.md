@@ -1,5 +1,13 @@
 # Autonomous Insurance Claims Processing Agent
 
+## Live Demo
+
+Click here to access the deployed application:
+
+👉 [Open Claims Processing Agent](https://claims-agent-hyxzkow59xzyxn97xnurae.streamlit.app/)
+
+
+
 ## Project Overview
 
 This project implements an AI-powered Insurance Claims Processing Agent that automatically extracts structured information from FNOL (First Notice of Loss) PDF documents and applies business routing rules to determine the appropriate processing workflow.
@@ -44,19 +52,6 @@ This system performs the following tasks:
 5. Routing logic is applied
 6. Result is displayed to user
 
----
-
-## Features
-
-- Upload FNOL PDF through web interface
-- Automatic information extraction using AI
-- Supports ACORD FNOL forms
-- Applies business routing rules automatically
-- Displays structured JSON output
-- Easy-to-use interface
-- Ready for deployment
-
----
 
 ## Technologies Used
 
@@ -280,53 +275,4 @@ This project was developed using the following approach:
 
 ---
 
-## Advantages
-
-- Automates manual claim processing
-- Reduces processing time
-- Improves efficiency
-- Accurate data extraction
-- Scalable solution
-- Easy-to-use interface
-
----
-
-## Future Improvements
-
-- Support scanned PDFs using OCR
-- Add database integration
-- Improve fraud detection
-- Add multi-file upload
-- Add user authentication
-
----
-
-## Deployment
-
-This application can be deployed using:
-
-- Streamlit Cloud
-- Local machine
-- Cloud platforms
-
-Deployment steps:
-
-1. Upload project to GitHub
-2. Connect GitHub to Streamlit Cloud
-3. Add API key in secrets
-4. Deploy application
-
----
-
-## Author
-
-Developed as part of AI Insurance Claims Processing project.
-
-Demonstrates:
-
-- AI Agent Development
-- Document Processing
-- LangChain Integration
-- AI-based Automation
-- Web Interface Deployment
-
+## Author: Vitta Venkata Rama Vivek
