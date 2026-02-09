@@ -1,0 +1,17 @@
+{
+  "extractedFields": {
+    "policyNumber": "",
+    "policyholderName": "Alice Johnson",
+    "dateOfLoss": "15/01/2026",
+    "location": "Miami, Florida, USA",
+    "estimatedDamage": "",
+    "claimType": "Vehicle",
+    "incidentDescription": "Minor collision with unknown object."
+  },
+  "missingFields": [
+    "policyNumber",
+    "estimatedDamage"
+  ],
+  "recommendedRoute": "Manual Review",
+  "reasoning": "Mandatory fields missing"
+}
